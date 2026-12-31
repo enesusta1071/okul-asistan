@@ -1,0 +1,220 @@
+{
+  "meta": {
+    "egitimOgretimYili": "2026-2027",
+    "kurum": "T.C. Millî Eğitim Bakanlığı (MEB)",
+    "kademe": "Lise (Ortaöğretim)",
+    "kaynak": "MEB 2026-2027 Eğitim Öğretim Yılı Çalışma Takvimi ve 2429 Sayılı Ulusal Bayram ve Genel Tatiller Hakkında Kanun",
+    "sonGuncelleme": "2026-12-31",
+    "versiyon": "1.0.0"
+  },
+  "donemler": {
+    "birinciDonem": {
+      "baslangic": "2026-09-14",
+      "baslangicGunu": "Pazartesi",
+      "bitis": "2027-01-22",
+      "bitisGunu": "Cuma",
+      "karneGunu": "2027-01-22"
+    },
+    "ikinciDonem": {
+      "baslangic": "2027-02-08",
+      "baslangicGunu": "Pazartesi",
+      "bitis": "2027-06-25",
+      "bitisGunu": "Cuma",
+      "karneGunu": "2027-06-25"
+    }
+  },
+  "tatiller": [
+    {
+      "id": "cumhuriyet-bayrami-arefesi-2026",
+      "ad": "Cumhuriyet Bayramı Arefesi",
+      "kategori": "resmi_tatil",
+      "baslangicTarihi": "2026-10-28",
+      "bitisTarihi": "2026-10-28",
+      "gunler": "Çarşamba",
+      "gunSayisi": 0.5,
+      "yarimGun": true,
+      "egitimYiliIcinde": true,
+      "aciklama": "Öğleden sonra (13.00 itibarıyla) yarım gün resmi tatil."
+    },
+    {
+      "id": "cumhuriyet-bayrami-2026",
+      "ad": "29 Ekim Cumhuriyet Bayramı",
+      "kategori": "resmi_tatil",
+      "baslangicTarihi": "2026-10-29",
+      "bitisTarihi": "2026-10-29",
+      "gunler": "Perşembe",
+      "gunSayisi": 1,
+      "yarimGun": false,
+      "egitimYiliIcinde": true,
+      "aciklama": "Ulusal bayram, tam gün resmi tatil."
+    },
+    {
+      "id": "birinci-ara-tatil-2026",
+      "ad": "1. Dönem Ara Tatili (Kasım Ara Tatili)",
+      "kategori": "ara_tatil",
+      "baslangicTarihi": "2026-11-16",
+      "bitisTarihi": "2026-11-20",
+      "gunler": "Pazartesi - Cuma",
+      "gunSayisi": 5,
+      "yarimGun": false,
+      "egitimYiliIcinde": true,
+      "aciklama": "MEB 1. dönem ara tatili. Hafta sonlarıyla birlikte 14-22 Kasım 2026 tarihleri arasında toplam 9 gün."
+    },
+    {
+      "id": "yilbasi-2027",
+      "ad": "Yılbaşı Tatili",
+      "kategori": "resmi_tatil",
+      "baslangicTarihi": "2027-01-01",
+      "bitisTarihi": "2027-01-01",
+      "gunler": "Cuma",
+      "gunSayisi": 1,
+      "yarimGun": false,
+      "egitimYiliIcinde": true,
+      "aciklama": "Yeni yıl resmi tatili. Hafta sonuyla birleşerek 3 gün (1-3 Ocak 2027)."
+    },
+    {
+      "id": "yariyil-tatili-2027",
+      "ad": "Yarıyıl Tatili (15 Tatil / Sömestr)",
+      "kategori": "yariyil_tatili",
+      "baslangicTarihi": "2027-01-25",
+      "bitisTarihi": "2027-02-05",
+      "gunler": "Pazartesi - Cuma",
+      "gunSayisi": 10,
+      "yarimGun": false,
+      "egitimYiliIcinde": true,
+      "aciklama": "MEB yarıyıl tatili. Hafta sonlarıyla birlikte 23 Ocak - 7 Şubat 2027 tarihleri arasında toplam 16 gün."
+    },
+    {
+      "id": "ikinci-ara-tatil-2027",
+      "ad": "2. Dönem Ara Tatili (Mart Ara Tatili)",
+      "kategori": "ara_tatil",
+      "baslangicTarihi": "2027-03-08",
+      "bitisTarihi": "2027-03-12",
+      "gunler": "Pazartesi - Cuma",
+      "gunSayisi": 5,
+      "yarimGun": false,
+      "egitimYiliIcinde": true,
+      "aciklama": "MEB 2. dönem ara tatili (Ramazan Bayramı ile birleşik). Hafta sonlarıyla birlikte 6-14 Mart 2027 tarihleri arasında toplam 9 gün."
+    },
+    {
+      "id": "ramazan-bayrami-arefesi-2027",
+      "ad": "Ramazan Bayramı Arefesi",
+      "kategori": "dini_bayram",
+      "baslangicTarihi": "2027-03-08",
+      "bitisTarihi": "2027-03-08",
+      "gunler": "Pazartesi",
+      "gunSayisi": 0.5,
+      "yarimGun": true,
+      "egitimYiliIcinde": true,
+      "aciklama": "Yarım gün resmi tatil. 2. dönem ara tatiline denk gelmektedir."
+    },
+    {
+      "id": "ramazan-bayrami-2027",
+      "ad": "Ramazan Bayramı",
+      "kategori": "dini_bayram",
+      "baslangicTarihi": "2027-03-09",
+      "bitisTarihi": "2027-03-11",
+      "gunler": "Salı - Perşembe",
+      "gunSayisi": 3,
+      "yarimGun": false,
+      "egitimYiliIcinde": true,
+      "aciklama": "3 günlük dini bayram tatili. 2. dönem ara tatili (8-12 Mart 2027) içerisindedir."
+    },
+    {
+      "id": "ulusal-egemenlik-ve-cocuk-bayrami-2027",
+      "ad": "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı",
+      "kategori": "resmi_tatil",
+      "baslangicTarihi": "2027-04-23",
+      "bitisTarihi": "2027-04-23",
+      "gunler": "Cuma",
+      "gunSayisi": 1,
+      "yarimGun": false,
+      "egitimYiliIcinde": true,
+      "aciklama": "Resmi tatil. Hafta sonuyla birleşerek 3 gün (23-25 Nisan 2027)."
+    },
+    {
+      "id": "emek-ve-dayanisma-gunu-2027",
+      "ad": "1 Mayıs Emek ve Dayanışma Günü",
+      "kategori": "resmi_tatil",
+      "baslangicTarihi": "2027-05-01",
+      "bitisTarihi": "2027-05-01",
+      "gunler": "Cumartesi",
+      "gunSayisi": 1,
+      "yarimGun": false,
+      "egitimYiliIcinde": true,
+      "aciklama": "Resmi tatil (Cumartesi gününe denk gelmektedir)."
+    },
+    {
+      "id": "kurban-bayrami-arefesi-2027",
+      "ad": "Kurban Bayramı Arefesi",
+      "kategori": "dini_bayram",
+      "baslangicTarihi": "2027-05-15",
+      "bitisTarihi": "2027-05-15",
+      "gunler": "Cumartesi",
+      "gunSayisi": 0.5,
+      "yarimGun": true,
+      "egitimYiliIcinde": true,
+      "aciklama": "Yarım gün resmi tatil (Cumartesi gününe denk gelmektedir)."
+    },
+    {
+      "id": "kurban-bayrami-2027",
+      "ad": "Kurban Bayramı",
+      "kategori": "dini_bayram",
+      "baslangicTarihi": "2027-05-16",
+      "bitisTarihi": "2027-05-19",
+      "gunler": "Pazar - Çarşamba",
+      "gunSayisi": 4,
+      "yarimGun": false,
+      "egitimYiliIcinde": true,
+      "aciklama": "4 günlük dini bayram tatili. 4. günü 19 Mayıs ile çakışmaktadır."
+    },
+    {
+      "id": "genclik-ve-spor-bayrami-2027",
+      "ad": "19 Mayıs Atatürk'ü Anma, Gençlik ve Spor Bayramı",
+      "kategori": "resmi_tatil",
+      "baslangicTarihi": "2027-05-19",
+      "bitisTarihi": "2027-05-19",
+      "gunler": "Çarşamba",
+      "gunSayisi": 1,
+      "yarimGun": false,
+      "egitimYiliIcinde": true,
+      "aciklama": "Resmi tatil. Kurban Bayramı'nın 4. günü ile aynı güne denk gelmektedir."
+    },
+    {
+      "id": "yaz-tatili-baslangici-2027",
+      "ad": "Yaz Tatili Başlangıcı",
+      "kategori": "yaz_tatili",
+      "baslangicTarihi": "2027-06-26",
+      "bitisTarihi": "2027-06-26",
+      "gunler": "Cumartesi",
+      "gunSayisi": 1,
+      "yarimGun": false,
+      "egitimYiliIcinde": false,
+      "aciklama": "25 Haziran 2027 Cuma günü karnelerin verilmesinin ardından yaz tatili başlar."
+    },
+    {
+      "id": "demokrasi-ve-milli-birlik-gunu-2027",
+      "ad": "15 Temmuz Demokrasi ve Millî Birlik Günü",
+      "kategori": "resmi_tatil",
+      "baslangicTarihi": "2027-07-15",
+      "bitisTarihi": "2027-07-15",
+      "gunler": "Perşembe",
+      "gunSayisi": 1,
+      "yarimGun": false,
+      "egitimYiliIcinde": false,
+      "aciklama": "Resmi tatil (yaz tatili dönemindedir)."
+    },
+    {
+      "id": "zafer-bayrami-2027",
+      "ad": "30 Ağustos Zafer Bayramı",
+      "kategori": "resmi_tatil",
+      "baslangicTarihi": "2027-08-30",
+      "bitisTarihi": "2027-08-30",
+      "gunler": "Pazartesi",
+      "gunSayisi": 1,
+      "yarimGun": false,
+      "egitimYiliIcinde": false,
+      "aciklama": "Resmi tatil (yaz tatili dönemindedir)."
+    }
+  ]
+}
